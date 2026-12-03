@@ -1027,7 +1027,7 @@ void NetLink::_logAttemptPlan() const
   for (size_t planIdx = 0; planIdx < _plan.size(); ++planIdx)
   {
     const AttemptPlan &p = _plan[planIdx];
-    const char *passwordLabel = p.password.isEmpty() ? "(open)" : p.password.c_str();
+    const char *passwordLabel = p.password.isEmpty() ? "(open)" : "(set)";
     const char *preferredLabel = p.preferredBssid.isEmpty() ? "(none)" : p.preferredBssid.c_str();
     debugI("  [%u] SSID: %s  password: %s  preferred BSSID: %s  (%u BSSID candidate(s))",
            static_cast<unsigned>(planIdx + 1),
