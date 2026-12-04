@@ -172,13 +172,13 @@ namespace
       return "AUTH_EXPIRE";
     case WIFI_REASON_AUTH_LEAVE:
       return "AUTH_LEAVE";
-    case WIFI_REASON_ASSOC_EXPIRE:
+    case 4: // ASSOC_EXPIRE, IDF 6: DISASSOC_DUE_TO_INACTIVITY
       return "ASSOC_EXPIRE";
     case WIFI_REASON_ASSOC_TOOMANY:
       return "ASSOC_TOOMANY";
-    case WIFI_REASON_NOT_AUTHED:
+    case 6: // NOT_AUTHED, IDF 6: CLASS2_FRAME_FROM_NONAUTH_STA
       return "NOT_AUTHED";
-    case WIFI_REASON_NOT_ASSOCED:
+    case 7: // NOT_ASSOCED, IDF 6: CLASS3_FRAME_FROM_NONASSOC_STA
       return "NOT_ASSOCED";
     case WIFI_REASON_ASSOC_LEAVE:
       return "ASSOC_LEAVE";
